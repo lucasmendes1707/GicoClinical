@@ -1,0 +1,35 @@
+# Pastas de build
+bin/
+obj/
+
+# Configurações do Visual Studio
+.vs/
+*.user
+*.suo
+
+# Logs e temporários
+*.log
+*.tmp
+
+# Pacotes NuGet
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+
+# Arquivos de publicação
+*.pubxml
+*.publishproj
+
+# Node.js
+node_modules/
+
+# VS Code
+.vscode/
+.history/
+
+
+
+
+
+
+
+

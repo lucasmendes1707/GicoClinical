@@ -1,0 +1,46 @@
+.topbar {
+  height: 64px;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  gap: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.botaoMenu {
+  background: none;
+  border: none;
+  font-size: 1.6rem;
+  color: #2e7d32;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  padding: 4px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.botaoMenu:hover {
+  background: #f1f8e9;
+}
+
+.titulo {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #2e7d32;
+  flex: 1;
+}
+
+.usuario {
+  font-size: 0.875rem;
+  color: #757575;
+  font-weight: 500;
+}
+
+.conteudo {
+  padding: 32px;
+}

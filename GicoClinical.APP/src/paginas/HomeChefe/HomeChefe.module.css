@@ -1,0 +1,76 @@
+.container {
+  max-width: 900px;
+}
+
+.cabecalho {
+  margin-bottom: 40px;
+}
+
+.titulo {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1b5e20;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  color: #757575;
+  font-size: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  border: 1.5px solid #f0f0f0;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+  border-color: #e8f5e9;
+}
+
+.cardIcone {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.7rem;
+  flex-shrink: 0;
+}
+
+.cardTexto h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #212121;
+  margin-bottom: 4px;
+}
+
+.cardTexto p {
+  font-size: 0.85rem;
+  color: #757575;
+  margin: 0;
+  line-height: 1.4;
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}

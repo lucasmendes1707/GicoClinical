@@ -1,0 +1,11 @@
+# secrets
+appsettings*.json
+*.env
+
+# frontend
+node_modules/
+
+# build
+bin/
+obj/
+dist/

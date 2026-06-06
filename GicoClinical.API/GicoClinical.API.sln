@@ -1,0 +1,65 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "GicoClinical.Api", "GicoClinical.Api", "{2F0B78AF-253B-1740-ED54-1A586E6E8D55}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "GicoClinical.Aplicacao", "GicoClinical.Aplicacao", "{84230151-35DF-DE44-4647-3505058B5731}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "GicoClinical.Dominio", "GicoClinical.Dominio", "{860DD94B-590D-B221-F8A3-F6E3138E7244}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "GicoClinical.Repositorio", "GicoClinical.Repositorio", "{9F4AEFCE-9B46-AA4E-DE9C-2A17FAE2E816}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "GicoClinical.Servicos", "GicoClinical.Servicos", "{E8FACB03-5E14-A33B-E3B6-9735FD91000E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GicoClinicalApi", "GicoClinical.Api\GicoClinicalApi.csproj", "{D8D97533-4E30-B6E9-4FE6-59E011286703}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GicoClinicalAplicacao", "GicoClinical.Aplicacao\GicoClinicalAplicacao.csproj", "{7C7B5425-520D-134D-E9B5-64AAAF0C85DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GicoClinicalDominio", "GicoClinical.Dominio\GicoClinicalDominio.csproj", "{6A21EE8F-ABCB-DAC4-BC50-848491A53CEC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GicoClinicalRepositorio", "GicoClinical.Repositorio\GicoClinicalRepositorio.csproj", "{7CFABA8A-16F5-CA08-C1B0-32B0F73698A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GicoClinicalServicos", "GicoClinical.Servicos\GicoClinicalServicos.csproj", "{71B8FAD2-E19A-3949-79A2-20F7B7E09A3A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D8D97533-4E30-B6E9-4FE6-59E011286703}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8D97533-4E30-B6E9-4FE6-59E011286703}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8D97533-4E30-B6E9-4FE6-59E011286703}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8D97533-4E30-B6E9-4FE6-59E011286703}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7C7B5425-520D-134D-E9B5-64AAAF0C85DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7C7B5425-520D-134D-E9B5-64AAAF0C85DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7C7B5425-520D-134D-E9B5-64AAAF0C85DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7C7B5425-520D-134D-E9B5-64AAAF0C85DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6A21EE8F-ABCB-DAC4-BC50-848491A53CEC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A21EE8F-ABCB-DAC4-BC50-848491A53CEC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A21EE8F-ABCB-DAC4-BC50-848491A53CEC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A21EE8F-ABCB-DAC4-BC50-848491A53CEC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7CFABA8A-16F5-CA08-C1B0-32B0F73698A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7CFABA8A-16F5-CA08-C1B0-32B0F73698A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7CFABA8A-16F5-CA08-C1B0-32B0F73698A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7CFABA8A-16F5-CA08-C1B0-32B0F73698A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71B8FAD2-E19A-3949-79A2-20F7B7E09A3A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71B8FAD2-E19A-3949-79A2-20F7B7E09A3A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71B8FAD2-E19A-3949-79A2-20F7B7E09A3A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71B8FAD2-E19A-3949-79A2-20F7B7E09A3A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{D8D97533-4E30-B6E9-4FE6-59E011286703} = {2F0B78AF-253B-1740-ED54-1A586E6E8D55}
+		{7C7B5425-520D-134D-E9B5-64AAAF0C85DF} = {84230151-35DF-DE44-4647-3505058B5731}
+		{6A21EE8F-ABCB-DAC4-BC50-848491A53CEC} = {860DD94B-590D-B221-F8A3-F6E3138E7244}
+		{7CFABA8A-16F5-CA08-C1B0-32B0F73698A7} = {9F4AEFCE-9B46-AA4E-DE9C-2A17FAE2E816}
+		{71B8FAD2-E19A-3949-79A2-20F7B7E09A3A} = {E8FACB03-5E14-A33B-E3B6-9735FD91000E}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E6A7CA88-D374-4EC6-A115-200DDB980B61}
+	EndGlobalSection
+EndGlobal

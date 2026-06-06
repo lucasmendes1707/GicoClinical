@@ -1,0 +1,187 @@
+.container {
+  width: 100%;
+}
+
+.cabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 24px;
+}
+
+.titulo {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1b5e20;
+  margin-bottom: 4px;
+}
+
+.subtitulo {
+  color: #757575;
+  font-size: 0.95rem;
+  margin: 0;
+}
+
+.botaoNovo {
+  padding: 10px 24px;
+  background: #2e7d32;
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.botaoNovo:hover {
+  background: #1b5e20;
+}
+
+.seletorData {
+  background: #ffffff;
+  padding: 16px 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  margin-bottom: 24px;
+  display: inline-flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.labelData {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #424242;
+}
+
+.inputData {
+  padding: 8px 12px;
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  outline: none;
+  cursor: pointer;
+}
+
+.inputData:focus {
+  border-color: #2e7d32;
+}
+
+.tabela {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.tabelaCabecalho th {
+  color: #757575;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  padding: 12px 16px;
+  border-bottom: 1.5px solid #f0f0f0;
+}
+
+.semDados {
+  text-align: center;
+  color: #bdbdbd;
+  padding: 32px;
+  font-size: 0.9rem;
+}
+
+.pacienteItem {
+  font-size: 0.85rem;
+  color: #424242;
+  padding: 2px 0;
+}
+
+.semPaciente {
+  font-size: 0.85rem;
+  color: #bdbdbd;
+}
+
+.botaoDeletar {
+  background: none;
+  border: none;
+  color: #c62828;
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: background 0.2s;
+}
+
+.botaoDeletar:hover {
+  background: #ffebee;
+}
+
+.modalGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.pacientesSection {
+  border: 1.5px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.pacientesSectionCabecalho {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  font-weight: 600;
+  color: #424242;
+}
+
+.botaoAdicionarPaciente {
+  background: none;
+  border: none;
+  color: #2e7d32;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.novoPacienteForm {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.semPaciente {
+  text-align: center;
+  color: #bdbdbd;
+  padding: 16px;
+  font-size: 0.875rem;
+}
+
+.listaPacientes {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.pacienteListaItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f5f5f5;
+  padding: 8px 12px;
+  border-radius: 6px;
+  font-size: 0.875rem;
+}
+
+.botaoRemoverPaciente {
+  background: none;
+  border: none;
+  color: #c62828;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
